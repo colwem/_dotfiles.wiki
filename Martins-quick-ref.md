@@ -13,3 +13,8 @@ to copy directory you must use the `-r` flag
 ### cp
 
 To copy directory use the `-r` flag
+
+### symlinks
+```
+ln -s target_path link_path
+```
