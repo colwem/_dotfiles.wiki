@@ -18,3 +18,14 @@ To copy directory use the `-r` flag
 ```
 ln -s target_path link_path
 ```
+
+### weechat
+
+Use the command `/help [subject]` to find a lot of answers to any question
+
+To find the channel to join
+```
+/msg alis list *python*
+```
+
+To set your autojoins `/autojoin --run`
